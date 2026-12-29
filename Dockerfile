@@ -546,7 +546,6 @@ RUN if getent group "${CONTAINER_GROUP_ID}" > /dev/null; then \
            "${CONTAINER_USER}"; \
        fi \
     && chown -R "${CONTAINER_USER}:${CONTAINER_GROUP}" "${HOME_ROOT_DIR}" \
-    && usermod -aG docker "${CONTAINER_USER}" && \
 # enable tools completions (required to run given tool to generate completion file content)
     ln -s /usr/local/bin/kubectl-cert_manager /usr/local/bin/cmctl && \
     cmctl completion bash > /usr/share/bash-completion/completions/cmctl && \
